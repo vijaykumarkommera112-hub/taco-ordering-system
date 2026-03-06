@@ -1,0 +1,15 @@
+node_modules
+.env
+.DS_Store
+dist
+build
+coverage
+*.log
+
+server/node_modules
+client/node_modules
+admin/node_modules
+
+server/.env
+client/dist
+admin/dist
